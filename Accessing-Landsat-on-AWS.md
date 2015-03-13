@@ -26,13 +26,18 @@ Each scene’s directory includes:
 * an index.html file that can be viewed in a browser to see the RGB preview and links to the GeoTIFFs and metadata files. For instance, the files associated with scene LC80030172015001LGN00 are available at:
  
 `s3://landsat-pds/L8/003/017/LC80030172015001LGN00/`
+
 or
-`http://landsat-pds.s3.amazonaws.com/L8/003/017/LC80030172015001LGN00/index.html`
+
+[http://landsat-pds.s3.amazonaws.com/L8/003/017/LC80030172015001LGN00/index.html](http://landsat-pds.s3.amazonaws.com/L8/003/017/LC80030172015001LGN00/index.html)
  
 A gzipped csv describing all available scenes is available at 
+
 `s3://landsat-pds/scene_list.gz`
+
 or
-`http://landsat-pds.s3.amazonaws.com/scene_list.gz`
+
+[http://landsat-pds.s3.amazonaws.com/scene_list.gz](http://landsat-pds.s3.amazonaws.com/scene_list.gz)
  
 If you use the [AWS Command Line Interface](http://aws.amazon.com/cli/), you can access the bucket with this simple command:
  
