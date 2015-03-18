@@ -21,8 +21,8 @@ Each scene’s directory includes:
 - a .TIF GeoTIFF for each of the scene’s up to 12 bands (note that the GeoTIFFs include 512x512 internal tiling)
 - .TIF.ovr overview file for each .TIF (useful in GDAL based applications)
 - a _MTL.txt metadata file
-- a small jpeg, 3 pixels squared jpg RGB preview of the scene
-- a 1,200 pixels squared jpg RGB preview of the scene
+- a small rgb preview jpeg, 3 percent of the original size
+- a larger rgb preview jpeg, 15 percent of the original size
 - an index.html file that can be viewed in a browser to see the RGB preview and links to the GeoTIFFs and metadata files. For instance, the files associated with scene LC80030172015001LGN00 are available at:
  
 `s3://landsat-pds/L8/003/017/LC80030172015001LGN00/`
