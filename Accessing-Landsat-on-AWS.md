@@ -25,12 +25,12 @@ Each scene’s directory includes:
 - a larger rgb preview jpeg, 15 percent of the original size
 - an index.html file that can be viewed in a browser to see the RGB preview and links to the GeoTIFFs and metadata files. For instance, the files associated with scene LC81390452014295LGN00 are available at:
  
-`s3://landsat-pds/L8/139/045/LC81390452014295LGN00/`
+`s3://landsat-pds/L8/009/047/LC80090472015059LGN00/`
 
 or
 
-[http://landsat-pds.s3.amazonaws.com/L8/139/045/LC81390452014295LGN00/index.html](http://landsat-pds.s3.amazonaws.com/L8/139/045/LC81390452014295LGN00/index.html)
- 
+[http://landsat-pds.s3.amazonaws.com/L8/009/047/LC80090472015059LGN00/index.html](http://landsat-pds.s3.amazonaws.com/L8/009/047/LC80090472015059LGN00/index.html)
+
 A gzipped csv describing all available scenes is available at 
 
 `s3://landsat-pds/scene_list.gz`
