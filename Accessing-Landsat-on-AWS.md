@@ -19,7 +19,7 @@ In this case, the scene corresponds to WRS path 139, WRS row 045, and was taken 
  
 Each scene’s directory includes:
 - a .TIF GeoTIFF for each of the scene’s up to 12 bands (note that the GeoTIFFs include 512x512 internal tiling)
-- .TIF.ovr overview file for each .TIF (useful in GDAL based applications)
+- .TIF.ovr overview file for each .TIF (useful in [GDAL](http://www.gdal.org) based applications)
 - a _MTL.txt metadata file
 - a small rgb preview jpeg, 3 percent of the original size
 - a larger rgb preview jpeg, 15 percent of the original size
